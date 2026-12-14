@@ -8,3 +8,6 @@
 
 
 #inserting content to new branch 'branch : new1' 
+
+
+# I'm inserting content to showcase the use of VS Code and github 
