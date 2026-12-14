@@ -13,4 +13,8 @@
 # I'm inserting content to showcase the use of VS Code and github 
 
 
+
 # Aditya is updating website content without telling to anyone
+
+#Gaurii is working on Adi's github and updating code content without knowing to aditya
+
